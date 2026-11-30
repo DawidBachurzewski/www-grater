@@ -3,68 +3,223 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grater</title>
-  <meta name="description" content="Grater – strona firmowa.">
+  <title>Grater – biuro rachunkowe w Brańsku</title>
+  <meta name="description" content="Biuro rachunkowe Grater w Brańsku. Księgowość, kadry i płace, rozliczenia podatkowe i ZUS dla firm z Brańska i okolic. Działamy od 1997 roku. Tel. 85 737 57 91.">
+  <meta property="og:title" content="Grater – biuro rachunkowe w Brańsku">
+  <meta property="og:description" content="Księgowość, kadry i płace, podatki i ZUS. Armii Krajowej 43B, Brańsk. Od 1997 roku.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="theme-color" content="#173f35">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Grater Urbańska i Bachurzewska sp.j.",
+    "legalName": "\"GRATER\" Urbańska i Bachurzewska spółka jawna",
+    "telephone": "+48857375791",
+    "foundingDate": "1997",
+    "taxID": "5431446275",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Armii Krajowej 43B",
+      "postalCode": "17-120",
+      "addressLocality": "Brańsk",
+      "addressRegion": "podlaskie",
+      "addressCountry": "PL"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 52.74896, "longitude": 22.81783 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }],
+    "areaServed": "Brańsk i okolice"
+  }
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="logo" href="./">Grater</a>
-      <nav>
-        <a href="#o-nas">O nas</a>
-        <a href="#oferta">Oferta</a>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+
+  <header class="top">
+    <div class="wrap top__row">
+      <a class="brand" href="./" aria-label="Grater – strona główna">
+        <span class="brand__mark" aria-hidden="true">G</span>
+        <span class="brand__name">Grater</span>
+      </a>
+      <nav class="nav" aria-label="Główna nawigacja">
+        <a href="#uslugi">Usługi</a>
+        <a href="#biuro">O biurze</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
+      <a class="top__tel" href="tel:+48857375791">85 737 57 91</a>
     </div>
   </header>
 
-  <main>
+  <main id="tresc">
     <section class="hero">
-      <div class="container">
-        <h1>Grater</h1>
-        <p class="lead">Krótki opis działalności firmy – do uzupełnienia.</p>
-        <a class="btn" href="#kontakt">Skontaktuj się</a>
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1>Biuro rachunkowe w&nbsp;Brańsku</h1>
+          <p class="hero__lead">Prowadzimy księgowość, kadry i&nbsp;płace oraz rozliczenia z&nbsp;urzędem skarbowym i&nbsp;ZUS dla firm z&nbsp;Brańska i&nbsp;okolic. Od 1997&nbsp;roku.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="tel:+48857375791">Zadzwoń: 85 737 57 91</a>
+            <a class="btn btn--ghost" href="#kontakt">Jak do nas trafić</a>
+          </div>
+        </div>
+
+        <aside class="ledger" aria-labelledby="godziny">
+          <div class="ledger__head">
+            <h2 id="godziny">Godziny otwarcia</h2>
+            <p class="status" id="status" aria-live="polite"></p>
+          </div>
+          <table class="hours">
+            <tbody>
+              <tr data-day="1"><th scope="row">Poniedziałek</th><td>8:00–17:00</td></tr>
+              <tr data-day="2"><th scope="row">Wtorek</th><td>8:00–17:00</td></tr>
+              <tr data-day="3"><th scope="row">Środa</th><td>8:00–17:00</td></tr>
+              <tr data-day="4"><th scope="row">Czwartek</th><td>8:00–17:00</td></tr>
+              <tr data-day="5"><th scope="row">Piątek</th><td>8:00–17:00</td></tr>
+              <tr data-day="6" class="is-off"><th scope="row">Sobota</th><td>nieczynne</td></tr>
+              <tr data-day="0" class="is-off"><th scope="row">Niedziela</th><td>nieczynne</td></tr>
+            </tbody>
+          </table>
+          <p class="ledger__addr">ul. Armii Krajowej 43B<br>17-120 Brańsk</p>
+        </aside>
       </div>
     </section>
 
-    <section id="o-nas">
-      <div class="container">
-        <h2>O nas</h2>
-        <p>Treść do uzupełnienia.</p>
-      </div>
-    </section>
+    <section class="services" id="uslugi" aria-labelledby="uslugi-h">
+      <div class="wrap">
+        <h2 id="uslugi-h" class="sec-title">W czym pomagamy</h2>
+        <p class="sec-lead">Bierzemy na siebie dokumenty, terminy i&nbsp;deklaracje, a&nbsp;Państwo mogą zająć się prowadzeniem firmy.</p>
 
-    <section id="oferta" class="alt">
-      <div class="container">
-        <h2>Oferta</h2>
-        <div class="grid">
-          <article class="card"><h3>Usługa 1</h3><p>Opis do uzupełnienia.</p></article>
-          <article class="card"><h3>Usługa 2</h3><p>Opis do uzupełnienia.</p></article>
-          <article class="card"><h3>Usługa 3</h3><p>Opis do uzupełnienia.</p></article>
+        <div class="cols">
+          <div class="col">
+            <h3>Księgowość</h3>
+            <ul>
+              <li>Księga przychodów i&nbsp;rozchodów</li>
+              <li>Ryczałt ewidencjonowany</li>
+              <li>Karta podatkowa</li>
+              <li>Ewidencja środków trwałych</li>
+              <li>Sprawozdania finansowe</li>
+              <li>Roczne rozliczenie działalności</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3>Kadry i&nbsp;płace</h3>
+            <ul>
+              <li>Listy płac</li>
+              <li>Deklaracje i&nbsp;składki ZUS</li>
+              <li>Umowy o&nbsp;pracę i&nbsp;umowy cywilnoprawne</li>
+              <li>Dokumentacja kadrowa i&nbsp;urlopowa</li>
+              <li>Świadectwa pracy</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3>Podatki</h3>
+            <ul>
+              <li>Deklaracje podatkowe</li>
+              <li>Rozliczenia PIT</li>
+              <li>Doradztwo podatkowe</li>
+              <li>Rozliczenia z&nbsp;urzędami</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3>Własna firma</h3>
+            <ul>
+              <li>Zakładanie i&nbsp;rejestracja działalności</li>
+              <li>Zgłoszenia identyfikacyjne i&nbsp;aktualizacyjne</li>
+              <li>Doradztwo przy prowadzeniu firmy</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="kontakt">
-      <div class="container">
-        <h2>Kontakt</h2>
-        <ul class="contact">
-          <li>E-mail: <a href="mailto:kontakt@example.com">kontakt@example.com</a></li>
-          <li>Telefon: <a href="tel:+48000000000">+48 000 000 000</a></li>
-          <li>Adres: do uzupełnienia</li>
-        </ul>
+    <section class="about" id="biuro" aria-labelledby="biuro-h">
+      <div class="wrap about__grid">
+        <div>
+          <h2 id="biuro-h" class="sec-title">O biurze</h2>
+          <p>Grater to biuro rachunkowe prowadzone przez dwie wspólniczki: Grażynę Bachurzewską i&nbsp;Teresę Urbańską. Pracujemy w&nbsp;Brańsku od 1997&nbsp;roku, a&nbsp;od 2002&nbsp;roku jako spółka jawna.</p>
+          <p>Obsługujemy lokalnych przedsiębiorców. Dokumenty można przynieść do biura osobiście, a&nbsp;sprawy z&nbsp;urzędem skarbowym i&nbsp;ZUS załatwiamy za Państwa.</p>
+        </div>
+        <dl class="facts">
+          <div class="fact">
+            <dt>Na rynku od</dt>
+            <dd>1997</dd>
+          </div>
+          <div class="fact">
+            <dt>Uprawnienia</dt>
+            <dd>Świadectwo kwalifikacyjne do usługowego prowadzenia ksiąg rachunkowych nr&nbsp;6649/1997</dd>
+          </div>
+          <div class="fact">
+            <dt>Bezpieczeństwo</dt>
+            <dd>Ubezpieczenie odpowiedzialności cywilnej (OC)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt" aria-labelledby="kontakt-h">
+      <div class="wrap contact__grid">
+        <div>
+          <h2 id="kontakt-h" class="sec-title">Kontakt</h2>
+          <p class="contact__tel"><a href="tel:+48857375791">85 737 57 91</a></p>
+          <address>
+            Grater Urbańska i&nbsp;Bachurzewska sp.j.<br>
+            ul. Armii Krajowej 43B<br>
+            17-120 Brańsk
+          </address>
+          <p class="contact__hours">Poniedziałek–piątek, 8:00–17:00</p>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=52.74896,22.81783" target="_blank" rel="noopener">Wyznacz trasę w&nbsp;Mapach Google</a>
+        </div>
+        <div class="map">
+          <iframe
+            title="Mapa: ul. Armii Krajowej 43B, Brańsk"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=22.8128%2C52.7470%2C22.8228%2C52.7510&amp;layer=mapnik&amp;marker=52.74896%2C22.81783"
+            loading="lazy"></iframe>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year"></span> Grater</p>
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <p>&bdquo;GRATER&rdquo; Urbańska i&nbsp;Bachurzewska spółka jawna<br>ul. Armii Krajowej 43B, 17-120 Brańsk</p>
+      <p>KRS 0000117469<br>NIP 543-144-62-75<br>REGON 050489002</p>
     </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    (function () {
+      var el = document.getElementById('status');
+      var parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Europe/Warsaw', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+      }).formatToParts(new Date());
+      var get = function (t) { return parts.find(function (p) { return p.type === t; }).value; };
+      var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(get('weekday'));
+      var mins = parseInt(get('hour'), 10) % 24 * 60 + parseInt(get('minute'), 10);
+      var workday = day >= 1 && day <= 5;
+      var row = document.querySelector('.hours tr[data-day="' + day + '"]');
+      if (row) row.classList.add('is-today');
+
+      if (workday && mins >= 480 && mins < 1020) {
+        el.textContent = 'Teraz otwarte, do 17:00';
+        el.classList.add('is-open');
+      } else {
+        var next;
+        if (workday && mins < 480) next = 'dziś od 8:00';
+        else if (day >= 1 && day <= 4) next = 'jutro od 8:00';
+        else next = 'w poniedziałek od 8:00';
+        el.textContent = 'Teraz zamknięte, zapraszamy ' + next;
+      }
+    })();
+  </script>
 </body>
 </html>
