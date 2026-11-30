@@ -10,6 +10,8 @@ Dane zebrane z publicznych rejestrów i katalogów firm (listopad 2026):
 - adres, telefon 85 737 57 91, godziny pn–pt 8–17, zakres usług, rok założenia 1997, OC (pkt.pl)
 - świadectwo kwalifikacyjne nr 6649/1997, G. Bachurzewska (cik.org.pl)
 
+Zdjęcia w `assets/img/` pochodzą z Wikimedia Commons (autorzy i licencje w stopce strony). Licencje CC BY-SA wymagają pozostawienia tych podpisów.
+
 Do potwierdzenia z firmą: aktualność telefonu i godzin, adres e-mail (nie znaleziono), pełny zakres usług.
 
 ## Struktura
