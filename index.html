@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grater</title>
+  <meta name="description" content="Grater – strona firmowa.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="./">Grater</a>
+      <nav>
+        <a href="#o-nas">O nas</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Grater</h1>
+        <p class="lead">Krótki opis działalności firmy – do uzupełnienia.</p>
+        <a class="btn" href="#kontakt">Skontaktuj się</a>
+      </div>
+    </section>
+
+    <section id="o-nas">
+      <div class="container">
+        <h2>O nas</h2>
+        <p>Treść do uzupełnienia.</p>
+      </div>
+    </section>
+
+    <section id="oferta" class="alt">
+      <div class="container">
+        <h2>Oferta</h2>
+        <div class="grid">
+          <article class="card"><h3>Usługa 1</h3><p>Opis do uzupełnienia.</p></article>
+          <article class="card"><h3>Usługa 2</h3><p>Opis do uzupełnienia.</p></article>
+          <article class="card"><h3>Usługa 3</h3><p>Opis do uzupełnienia.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="container">
+        <h2>Kontakt</h2>
+        <ul class="contact">
+          <li>E-mail: <a href="mailto:kontakt@example.com">kontakt@example.com</a></li>
+          <li>Telefon: <a href="tel:+48000000000">+48 000 000 000</a></li>
+          <li>Adres: do uzupełnienia</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Grater</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
